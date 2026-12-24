@@ -4,45 +4,45 @@
   "ok": true,
   "published": true,
   "event": "schedule",
-  "generatedAt": "2026-12-24T03:18:15Z",
-  "t0": "2026-12-24T03:00:00Z",
-  "startedAt": "2026-12-24T03:18:15Z",
-  "finishedAt": "2026-12-24T03:33:11Z",
-  "durationSec": 896,
+  "generatedAt": "2026-12-24T12:31:08Z",
+  "t0": "2026-12-24T12:00:00Z",
+  "startedAt": "2026-12-24T12:31:08Z",
+  "finishedAt": "2026-12-24T13:04:40Z",
+  "durationSec": 2012,
   "engineExit": 0,
-  "bytesDownloaded": 2388356611,
-  "requests": 2549,
-  "plannedBytes": 2388356611,
-  "bytesWritten": 10271,
+  "bytesDownloaded": 2492036313,
+  "requests": 2873,
+  "plannedBytes": 2492036313,
+  "bytesWritten": 9396,
   "models": [
     {
       "id": "hrrr",
-      "run": "2026-12-24T00:00:00Z",
+      "run": "2026-12-24T06:00:00Z",
       "status": "ok",
       "maxH": 48
     },
     {
       "id": "rrfs",
-      "run": "2026-12-24T00:00:00Z",
+      "run": "2026-12-24T06:00:00Z",
       "status": "ok",
-      "maxH": 51
+      "maxH": 54
     },
     {
       "id": "gfs",
-      "run": "2026-12-23T18:00:00Z",
+      "run": "2026-12-24T06:00:00Z",
       "status": "ok",
-      "maxH": 57
+      "maxH": 54
     },
     {
       "id": "ecmwf",
-      "run": "2026-12-23T18:00:00Z",
+      "run": "2026-12-24T06:00:00Z",
       "status": "ok",
-      "maxH": 57
+      "maxH": 54
     }
   ],
   "ens": {
     "src": "ecmwf-ens",
-    "run": "2026-12-23T18:00:00Z",
+    "run": "2026-12-24T00:00:00Z",
     "members": 50,
     "blocksPresent": 8
   },
